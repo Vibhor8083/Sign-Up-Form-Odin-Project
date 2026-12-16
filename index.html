@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+    <div class="body">
+        <div class="left">
+            <div class="norse">
+                <div class="logo">
+                    <img src="./img/image.png" alt="logo-image">
+                    <p>Odin</p>
+                </div>
+            </div>
+            <div class="credit">
+                Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> on <a
+                    href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA">Unplash</a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="up">
+                <div class="firstText">
+                    <p>This is not a real online service! You know you need something like this in your life to help you
+                        realize your deepest dreams.</p>
+                    <p>Sign up now to get started.</p>
+                </div>
+                <div class="secondText">
+                    <p>You know you want to.</p>
+                </div>
+            </div>
+            <div class="middle">
+                <h3>Let's do this!</h3>
+                <form id="signup">
+                    <div class="name">
+                        <div class="firstName box">
+                            <label for="first">FIRST NAME</label>
+                            <input type="text" id="first" required>
+                        </div>
+                        <div class="lastName box">
+                            <label for="last">LAST NAME</label>
+                            <input type="text" id="last">
+                        </div>
+                    </div>
+                    <div class="secondBox">
+                        <div class="email box">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" required>
+                        </div>
+                        <div class="phone box">
+                            <label for="phn">PHONE NUMBER</label>
+                            <input type="tel" id="phn" required>
+                        </div>
+                    </div>
+                    <div class="password">
+                        <div class="firstpass box">
+                            <label for="pass">PASSWORD</label>
+                            <input type="password" id="pass" minlength="8" required>
+                        </div>
+                        <div class="secondpass box">
+                            <label for="pass2">CONFIRM PASSWORD</label>
+                            <input type="password" id="pass2" required>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="down">
+                <button type="submit" class="create" form="signup">Create Account</button>
+                <div class="login">
+                    Already have an account?
+                    <a href="https://www.google.com" target="_blank" rel="noreferrer">Log in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
